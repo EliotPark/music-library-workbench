@@ -1,0 +1,14 @@
+{
+  "name": "music-library-workbench",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "dev": "node local/site.js serve",
+    "build": "node local/site.js build",
+    "scan": "node local/cli.js scan",
+    "sheets": "node local/cli.js sheets",
+    "test": "node --test"
+  }
+}
